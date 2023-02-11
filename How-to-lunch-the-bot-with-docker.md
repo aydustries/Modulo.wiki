@@ -19,11 +19,12 @@ services:
 
 Then you create a `Module` folder.
 
-![](./img/build.png)
+![](https://user-images.githubusercontent.com/72011165/218261283-ebca395b-8fd2-4091-8e85-1783974457ad.png)
+
 
 And in this folder you put your modules.
 
-![](./img/module.png)
+![](https://user-images.githubusercontent.com/72011165/218261296-2b07465e-84b3-4acc-98bb-3f2ce1efc3ce.png)
 
 To launch the bot you return in the folder where there is the file `docker-compose.yml` and you make:
 
@@ -48,7 +49,7 @@ Then the build with gradle.
 Then you go to the `build/libs` folder and launch the jar.
 And you copy the `.jar` file to a folder.
 
-![](./img/build1.png)
+![](https://user-images.githubusercontent.com/72011165/218261304-d368552a-3e09-401d-b240-19ce12c1ecc2.png)
 
 Then you will have to create a `start.sh` file and fill it like this:
 
@@ -63,7 +64,7 @@ done
 
 Now you should have a file like this:
 
-![](./img/build2.png)
+![](https://user-images.githubusercontent.com/72011165/218261326-a76e7b9f-ad60-4dd3-a981-d26456c75eca.png)
 
 You can now launch the bot with the command:
 
@@ -73,13 +74,13 @@ You can now launch the bot with the command:
 
 If you have this error:
 
-![](./img/error_java.png)
+![](https://user-images.githubusercontent.com/72011165/218261344-ef90cbe5-7ecb-4604-8f9a-2a051eafd82b.png)
 
 Your java version is not the right one. You must have version 19 of [java](https://www.oracle.com/java/technologies/javase/jdk19-archive-downloads.html).
 
 Once launched you should have this error:
 
-![](./img/error2.png)
+![](https://user-images.githubusercontent.com/72011165/218261351-29dbb523-2eb6-4f6f-9db8-1c71f17b680a.png)
 
 This is normal you should also have created a `ModuloCore` folder and in this folder a `configuration.json` file like this:
 
