@@ -8,6 +8,7 @@ You can see it as a minecraft server with plugins. Modulo will load the modules 
 - [How to deploy](#how-to-deploy)
 - [How To Developers](#how-to-developers)
 - [Basic Usage](#basic-usage)
+- [Credits](https://github.com/aytronnn/Modulo/wiki#credits)
 
 ## How to build
 
