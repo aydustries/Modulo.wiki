@@ -1,4 +1,4 @@
-# Modulo [![Latest version](https://shields.io/github/release/Javacord/Javacord.svg?label=Version&colorB=brightgreen&style=flat-square)](https://github.com/Javacord/Javacord/releases/latest)
+# Modulo [![Latest version](https://shields.io/github/release/Modulo/Modulo.svg?label=Version&colorB=brightgreen&style=flat-square)](https://github.com/aytronnn/Modulo/releases/latest)
 Create your bot discord more easily with Modulo. Allows you to add features easily with modules.
 You can see it as a minecraft server with plugins. Modulo will load the modules you added in the modules folder.
 
